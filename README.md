@@ -123,4 +123,4 @@
 | `step4_domain_vs_intent.csv` | Domain (10 類) vs. Intent (150 類) 對照數據表 |
 
 * **環境需求**：Google Colab (Python 3)、`pandas`、`numpy`、`scipy`、`scikit-learn`、`sentence-transformers`、`matplotlib`、`seaborn`。
-* 開啟上方 [Colab 實作連結](https://colab.research.google.com/drive/1LdPHAFR6eNQuBsloFmaIZMWaan0KW4cb?usp=sharing) 依序執行即可完整重現所有數據與圖表。# 1151-clinc150-clustering-analysis
+* 開啟上方 [Colab 實作連結](https://colab.research.google.com/drive/1LdPHAFR6eNQuBsloFmaIZMWaan0KW4cb?usp=sharing) 依序執行即可完整重現所有數據與圖表。
