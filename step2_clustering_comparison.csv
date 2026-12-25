@@ -1,0 +1,7 @@
+Method,#clusters,#noise,Silhouette (cosine),NMI,Purity
+TF-IDF + KMeans (K=10),10,0,0.0289,0.1259,0.269
+TF-IDF + Agglomerative (Ward),10,0,0.0065,0.2554,0.3405
+TF-IDF + DBSCAN (eps=0.35),13,1921,0.6261,0.0711,0.1395
+Embedding + KMeans (K=10),10,0,0.0797,0.5218,0.5405
+Embedding + Agglomerative (Ward),10,0,0.0627,0.6196,0.589
+Embedding + DBSCAN (eps=0.35),71,999,0.367,0.4749,0.571
