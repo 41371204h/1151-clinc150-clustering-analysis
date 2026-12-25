@@ -1,0 +1,5 @@
+Setting (Embedding),Silhouette (cos),NMI (vs 10 Domains),Purity (vs 10 Domains),NMI (vs 150 Intents),Purity (vs 150 Intents)
+Full (22.5k) K-Means (K=10),0.0867,0.4908,0.5403,0.5225,0.0666
+Full (22.5k) K-Means (K=150),0.2276,0.5834,0.9284,0.8974,0.7915
+Sub (2k) Agg-Ward (K=10),0.0627,0.6196,0.589,0.5573,0.0945
+Sub (2k) Agg-Ward (K=150),0.2339,0.5865,0.9215,0.8962,0.7755
